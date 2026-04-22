@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flowers cake</title>
+
+    <style>
+        body {
+    background-image: url('download\ \(3\).jpg');
+    background-size: cover;
+    background-position: center; /* Centraliza a imagem de fundo */
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    
+    /* Centraliza os elementos (divs, h1, etc) na tela */
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    justify-content: center;
+    
+    min-height: 100vh; /* Garante que o corpo tenha a altura total da tela */
+    margin: 0;
+}
+
+h1, h2, div {
+    text-align: center;
+    color: rgb(17, 150, 0);
+    font-weight: 10000000000000;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+    </style>
+</head>
+<body>
+    
+    <h1>Flowers cake</h1>
+    <h2>Aviso site criado para brincadeira</h2>
+    
+    <div>
+    <input type="text" placeholder="Nome do cliente">
+
+                <label for="quantity">Numero da Mesa:</label>
+            <input type="number" id="quantity" name="Quantidade" min="1" value="1" required>
+
+    <select name="Selecione" id="Selecione">Selecione a comida
+    
+    <option value="">Selecione a comida</option>
+    <option value="">Bolo</option>
+    <option value="">Pudim</option>
+    <option value="">Cupcake</option>
+    <option value="">Pizza</option>
+    <option value="">hamburg</option>
+    </select>
+
+    <select name="Selecione a Bebida" id="Selecione a Bebida">
+        <option value="1/2">Selecione a Bebiba</option>
+        <option value="1">Coca Cola</option>
+        <option value="2">Guarana</option>
+        <option value="3">Pepsi</option>
+        <option value="4">Fanta Laranja</option>
+        <option value="5">Sprite</option>
+    </select>
+    </div>
+    <button type="button" onclick="alert('Pedido Finalizado')">Pedido Finalizado </button>
+</body>
+</html>
